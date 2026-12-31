@@ -1,19 +1,35 @@
 # Hey, I'm Indira Keerthana! 👋
 
-Still figuring things out — but intentionally.
+I'm a Computer Science and Engineering undergraduate interested in backend engineering, cybersecurity, and AI.
 
-I learn things that can actually help me build impactful 
-solutions, not just things that look good on a resume.
-Currently deep into AI and loving every confusing bit of it.
+Still figuring things out — but intentionally. I enjoy exploring unfamiliar systems, understanding how they work, and building solutions to real problems.
 
-I'm someone who'd rather discover and experiment with 
-something new than stay comfortable with what I already know.
+## What I'm exploring
 
-So far that's led me to build a carbon footprint tracker,
-a digital privacy tool, and a stock trading platform along the way.
+- Backend development, REST APIs, and full-stack applications
+- Cybersecurity, digital privacy, and threat intelligence
+- AI-assisted applications and open-source software
 
-📝 I write about my journey on [Dev.to](https://dev.to/indirakeerthana)
+## Selected projects
 
-🌍 My community work → [Tech Community](https://github.com/IndiraKeerthana/Tech-Community)
+| Project | What it's about |
+| --- | --- |
+| [DetectThreatAI](https://github.com/IndiraKeerthana/Detect-Threat-AI) | AI-assisted email forensics and threat intelligence using Python, FastAPI, React and TypeScript |
+| [Traceera](https://github.com/IndiraKeerthana/traceera-digital-compass) | Hackathon prototype for digital footprint awareness and privacy-risk visualization |
+| [Code Quality Analyzer](https://github.com/IndiraKeerthana/Code-Quality-Analyzer) | JavaFX desktop tool for heuristic source-code metrics, scoring and HTML reports |
+| [AICTE-Drishti](https://github.com/IndiraKeerthana/AICTE-Drishti) | Document scrutiny and regulatory verification prototype with a human-in-the-loop workflow |
+| [Password Manager](https://github.com/IndiraKeerthana/Password-Manager) | Flutter and Supabase academic project exploring credential management and client-side encryption |
+| [Zerodha Clone](https://github.com/IndiraKeerthana/Zerodha-Clone) | React-based trading platform interface and portfolio dashboard learning project |
 
-💼 [LinkedIn](https://www.linkedin.com/in/indira-keerthana-pulla/)
+## Technologies I work with
+
+Java · Python · JavaScript · TypeScript · React · FastAPI · Flutter · Git
+
+## Currently working on
+
+Building my understanding of cybersecurity and contributing to open-source projects, with a focus on learning how real-world codebases are maintained, tested, and improved.
+
+## Find me
+
+- [LinkedIn](https://www.linkedin.com/in/indira-keerthana-pulla/)
+- [Dev.to](https://dev.to/indirakeerthana)
